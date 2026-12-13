@@ -1,0 +1,22 @@
+name: flappy_bird
+description: "Flappy Bird"
+publish_to: 'none' # pub.dev에 배포하지 않음
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.0 # 이 저장소 개발용. 게임 코드 자체는 Flutter 3.27 이상이면 동작
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # [통합 시 필요] 최고 점수 저장용. 통합 프로젝트 pubspec에도 이 줄을 추가
+  shared_preferences: ^2.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0 # 코드 검사(analyze)용, 통합에는 불필요
+
+flutter:
+  uses-material-design: true # 뒤로가기 아이콘(Icons) 사용
+  # 이미지·폰트·사운드 에셋 없음 → assets 설정 불필요
